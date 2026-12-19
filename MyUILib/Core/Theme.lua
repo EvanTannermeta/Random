@@ -1,0 +1,16 @@
+return {
+    Background   = Color3.fromRGB(24, 24, 28),
+    Surface      = Color3.fromRGB(32, 32, 38),
+    SurfaceAlt   = Color3.fromRGB(40, 40, 48),
+    TitleBar     = Color3.fromRGB(28, 28, 34),
+    Accent       = Color3.fromRGB(88, 132, 255),
+    Text         = Color3.fromRGB(240, 240, 245),
+    TextMuted    = Color3.fromRGB(150, 150, 160),
+    Border       = Color3.fromRGB(52, 52, 62),
+    Danger       = Color3.fromRGB(232, 76, 76),
+    Font         = Enum.Font.GothamMedium,
+    FontBold     = Enum.Font.GothamBold,
+    Corner       = UDim.new(0, 8),
+    CornerSmall  = UDim.new(0, 6),
+    Padding      = 10,
+}
